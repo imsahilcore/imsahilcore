@@ -108,22 +108,6 @@ Campaigns and landing pages designed to drive measurable results.
 
 </div>
 
-<!-- GitHub stats: delete from here to "end stats" to hide this section -->
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=imsahilcore&hide_border=true&background=020C14&ring=703CF0&fire=BEAAFF&currStreakLabel=BEAAFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=BEAAFF&dates=94A3B8&stroke=1E293B" alt="GitHub contribution streak" />
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=imsahilcore&theme=midnight_purple" alt="GitHub contributions over the last year" />
-
-</div>
-
-<!-- end stats -->
-
 ---
 
 <div align="center">
